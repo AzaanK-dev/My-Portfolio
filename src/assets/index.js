@@ -37,8 +37,10 @@ import techzone from "./company/techzone.png";
 import ubit from "./company/ubit.png";
 
 import skillnest from "./skillnest.png";
-import echoplay from "./echoplay.png"
+import codeconnect from "./codeconnect.png";
+import echoplay from "./echoplay.jpg"
 import shophub from "./shophub.png";
+import forreal from "./forreal.png";
 import aerocasta from "./aerocasta.png"
 import blogzaan from "./blogzaan.png";
 import bakeryweb from "./bakeryweb.png";
@@ -85,8 +87,10 @@ export {
   flyrank,
 
   skillnest,
+  codeconnect,
   echoplay,
   shophub,
+  forreal,
   aerocasta,
   blogzaan,
   bakeryweb,

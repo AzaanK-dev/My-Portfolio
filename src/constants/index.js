@@ -17,7 +17,9 @@ import {
   python,
 
   skillnest,
+  codeconnect,
   echoplay,
+  forreal,
   blogzaan,
   bakeryweb,
   todoweb,
@@ -264,10 +266,49 @@ const projects = [
         name: "tailwind",
         color: "pink-text-gradient",
       },
+      {
+        name: "firebase",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "ATS resume",
+        color: "green-text-gradient",
+      },
     ],
     image: skillnest,
     live_link: "https://skillnest-web.netlify.app/",
     source_code_link: "https://github.com/AzaanK-dev/SkillNest-Project",
+  },
+
+  {
+    name: "CodeConnect'26",
+    description:
+      "CodeConnect'26 is a full-stack hackathon platform for UBIT, University of Karachi, enabling online team registration, project submissions, and competition management through a modern, responsive interface.",
+    tags: [
+      {
+        name: "next.js",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "typescript",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "figma",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "full-stack",
+        color: "green-text-gradient",
+      },
+    ],
+    image: codeconnect,
+    live_link: "https://vibecoding-cc26.vercel.app/",
+    source_code_link: "https://github.com/AzaanK-dev/VibeCoding-CC26",
   },
 
   {
@@ -286,6 +327,14 @@ const projects = [
       {
         name: "tailwind",
         color: "pink-text-gradient",
+      },
+      {
+        name: "context API",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "axios",
+        color: "green-text-gradient",
       },
     ],
     image: shophub,
@@ -311,10 +360,49 @@ const projects = [
         name: "mongodb",
         color: "pink-text-gradient",
       },
+      {
+        name: "mongoose",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "REST APIs",
+        color: "green-text-gradient",
+      },
     ],
     image: echoplay,
     live_link: "",
     source_code_link: "https://github.com/AzaanK-dev/Backend-Project",
+  },
+
+  {
+    name: "ForReal",
+    description:
+       "ForReal is a prototype of an AI-powered scam detection platform designed to analyze suspicious messages, screenshots, and URLs using AI integration, OCR, and URL verification to identify potential online scams.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "AI integration",
+        color: "green-text-gradient",
+      },
+      {
+        name: "javascript",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "API integration",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "prompt engineering",
+        color: "green-text-gradient",
+      },
+    ],
+    image: forreal,
+    live_link: "https://forreal-web.netlify.app",
+    source_code_link: "https://github.com/AzaanK-dev/ForReal",
   },
 
   {
@@ -333,6 +421,14 @@ const projects = [
       {
         name: "openmetio",
         color: "pink-text-gradient",
+      },
+      {
+        name: "HTML",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "geolocation API",
+        color: "green-text-gradient",
       },
     ],
     image: aerocasta,
@@ -357,6 +453,14 @@ const projects = [
         name: "tailwind",
         color: "pink-text-gradient",
       },
+      {
+        name: "CRUD operations",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "AOS animations",
+        color: "green-text-gradient",
+      },
     ],
     image: blogzaan,
     live_link: "https://blogzaan.netlify.app/",
@@ -375,7 +479,19 @@ const projects = [
       {
         name: "css",
         color: "green-text-gradient",
-      }
+      },
+      {
+        name: "responsive design",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "UI design",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "frontend",
+        color: "green-text-gradient",
+      },
     ],
     image: bakeryweb,
     live_link: "https://bakersnblessed.netlify.app/",
@@ -399,6 +515,14 @@ const projects = [
         name: "javascript",
         color: "pink-text-gradient",
       },
+      {
+        name: "DOM manipulation",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "local storage",
+        color: "green-text-gradient",
+      },
     ],
     image: todoweb,
     live_link: "https://moderntodolistweb.netlify.app/",
@@ -417,6 +541,18 @@ const projects = [
       },
       {
         name: "OOP",
+        color: "green-text-gradient",
+      },
+      {
+        name: "file handling",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "exception handling",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "data persistence",
         color: "green-text-gradient",
       },
     ],
