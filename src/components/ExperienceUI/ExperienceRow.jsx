@@ -1,8 +1,9 @@
 import React, { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import ContributionsRail from "./ContributionsRail";
-import { productContributions } from "../../constants";
 import { theme } from "./theme";
+import CredentialsMenu from "./CredentialsMenu";
+import { productContributions, experienceCredentials } from "../../constants";
 
 const slug = (s = "") => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
@@ -13,12 +14,20 @@ const getContributions = (company = "") => {
   return key ? productContributions[key] : [];
 };
 
+const getCredentials = (company = "") => {
+  const name = company.toLowerCase();
+  const key = Object.keys(experienceCredentials ?? {}).find((k) => name.includes(k));
+  return key ? experienceCredentials[key] : [];
+};
+
+
 const ExperienceRow = ({ exp, index }) => {
   const reduce = useReducedMotion();
   const contributions = getContributions(exp.company);
   const titleId = `exp-${slug(exp.company)}`;
   const [showMore, setShowMore] = useState(false);
   const isMobile = window.innerWidth < 640;
+  const credentials = getCredentials(exp.company);
 
   return (
     <motion.li
@@ -57,22 +66,33 @@ const ExperienceRow = ({ exp, index }) => {
         )}
 
         {/* role */}
-        <div className="mt-6 flex items-center gap-3">
-          <div
-            className="flex h-11 w-11 flex-shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white"
-            style={{ border: `1px solid ${theme.line}` }}
-          >
-            {exp.logo && (
-              <img src={exp.logo} alt={`${exp.company} logo`} className="h-full w-full object-contain" />
-            )}
+        <div className="mt-6 flex items-center justify-between gap-3">
+          <div className="mt-6 flex items-center gap-3">
+            <div
+              className="flex h-11 w-11 flex-shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white"
+              style={{ border: `1px solid ${theme.line}` }}
+            >
+              {exp.logo && (
+                <img src={exp.logo} alt={`${exp.company} logo`} className="h-full w-full object-contain" />
+              )}
+            </div>
+            <div className="min-w-0">
+              <p className="text-[15px] font-semibold">{exp.company}</p>
+              <p className="text-[13px]" style={{ color: theme.muted }}>
+                {exp.type}
+              </p>
+            </div>
           </div>
-          <div className="min-w-0">
-            <p className="text-[15px] font-semibold">{exp.company}</p>
-            <p className="text-[13px]" style={{ color: theme.muted }}>
-              {exp.type}
-            </p>
-          </div>
+
+          {!isMobile && (
+            <CredentialsMenu id={`${titleId}-credentials`} company={exp.company} docs={credentials} />
+          )}
+
         </div>
+
+        {isMobile && (
+          <CredentialsMenu id={`${titleId}-credentials`} company={exp.company} docs={credentials} />
+        )}
 
         <h3 id={titleId} className="mt-4 text-[26px] font-bold leading-tight sm:text-[30px]">
           {exp.role}

@@ -227,6 +227,23 @@ const experiences = [
   },
 ];
 
+export const experienceCredentials = {
+  naxasware: [
+    {
+      id: "experience-letter",
+      title: "Experience Letter",
+      pdf: "https://drive.google.com/file/d/18pt_xGQyKM_BcghObtqedUxrCWUoGZVb/preview",
+      previewImage: null,
+    },
+    {
+      id: "letter-of-recommendation",
+      title: "Letter of Recommendation",
+      pdf: "https://drive.google.com/file/d/1pqtjWAHmB8MVJ6choi5veJAqE93N_8nh/preview",
+      previewImage: null,
+    },
+  ],
+};
+
 export const productContributions = {
   naxasware: [
     {
@@ -279,7 +296,6 @@ export const productContributions = {
     },
   ],
 };
-
 
 const projects = [
 
