@@ -28,7 +28,6 @@ import {
   bankingSystem,
 
   naxasware,
-  flyrank,
 
   ccfj,
   techzone,
@@ -208,7 +207,7 @@ const experiences = [
     role: "Frontend Developer",
     company: "Naxasware",
     type: "Part-time",
-    period: "2026 – Present",
+    period: "May 2026 – Aug 2026",
     location: "Hybrid",
     accentClass: "text-[#a855f7]",
     accentHex: "#a855f7",
@@ -219,32 +218,67 @@ const experiences = [
     description:
       "Developed and delivered frontend solutions for end-to-end digital projects, transforming requirements and designs into production-ready user interfaces. ",
     highlights: [
-      "Built a reusable design system adopted across 3 products",
-      "Utilized Git for version control, enabling efficient collaboration and streamlined development workflows.",
+      "Built scalable, maintainable, and responsive web applications using React.js and Next.js, with a strong focus on performance optimization and user experience.",
+      "Collaborated with stakeholders to estimate project scope and participated in design discussions and code reviews.",
+      "Utilized Git for version control, enabling efficient collaboration and streamlined development workflows."
+
     ],
-    skills: ["Next.js", "React", "Javascript", "Tailwind CSS"],
-  },
-  {
-    role: "Backend AI Intern",
-    company: "Flyrank AI",
-    type: "Internship",
-    period: "2026 – Present",
-    location: "Remote",
-    accentClass: "text-[#06b6d4]",
-    accentHex: "#06b6d4",
-    glowHex: "rgba(6,182,212,0.30)",
-    borderHex: "rgba(6,182,212,0.45)",
-    pillBg: "rgba(6,182,212,0.15)",
-    logo: flyrank,
-    description:
-      "Selected as a Backend AI Engineer Intern at Flyrank AI, with the internship scheduled to commence in July 2026.",
-    highlights: [
-      "Will work with international engineering teams on development workflows and code reviews.",
-      "Expected to gain hands-on experience in backend architecture, AI integrations, and modern engineering best practices."
-    ],
-    skills: ["Upcoming ..."],
+    skills: ["Next.js", "React", "Typescript", "Javascript", "ShadCN", "Figma", "Tailwind CSS", "Product Design"],
   },
 ];
+
+export const productContributions = {
+  naxasware: [
+    {
+      id: "times-website",
+      name: "Times Website",
+      thumbnail: "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862012/Screenshot_2026-11-27_223055_yjvnsf.png",
+      screenshots: [
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862012/Screenshot_2026-11-27_223055_yjvnsf.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862011/Screenshot_2026-11-27_223130_uactdx.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862011/Screenshot_2026-11-27_223226_hbxqsb.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862012/Screenshot_2026-11-27_223249_xn3y1m.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862011/Screenshot_2026-11-27_223309_dukski.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862010/Screenshot_2026-11-27_223341_xw3qkr.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862011/Screenshot_2026-11-27_223424_slnhbj.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862010/Screenshot_2026-11-27_223404_phyjfy.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862010/Screenshot_2026-11-27_223446_udjyru.png"
+      ],
+      video: null,
+    },
+    {
+      id: "brand-os",
+      name: "Brand-OS",
+      thumbnail: "https://res.cloudinary.com/dttmiez4n/image/upload/v1795863306/Screenshot_2026-11-27_221527_e5b3wc.png",
+      screenshots: [
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795863306/Screenshot_2026-11-27_221527_e5b3wc.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795863305/Screenshot_2026-11-27_221659_lxn1gq.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795863300/Screenshot_2026-11-27_221726_n1z8cv.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795863296/Screenshot_2026-11-27_221835_bb3qzo.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795863293/Screenshot_2026-11-27_221910_r6jqf8.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795863289/Screenshot_2026-11-27_221956_fffuhv.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795863288/Screenshot_2026-11-27_222044_gvxwin.png"
+      ],
+      video: null,
+    },
+    {
+      id: "journey-os",
+      name: "Journey-OS",
+      thumbnail: "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862610/Screenshot_2026-11-27_220535_d3mizx.png",
+      screenshots: [
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862610/Screenshot_2026-11-27_220535_d3mizx.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862594/Screenshot_2026-11-27_221102_gmlaci.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862598/Screenshot_2026-11-27_220859_tcto02.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795863154/Screenshot_2026-11-28_155142_clxx2t.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862594/Screenshot_2026-11-27_221004_dt0byo.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862594/Screenshot_2026-11-27_221214_odaoxh.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862593/Screenshot_2026-11-27_221245_mo9hfp.png",
+        "https://res.cloudinary.com/dttmiez4n/image/upload/v1795862836/Screenshot_2026-11-27_221324_qbc9ke.png"
+      ],
+      video: null,
+    },
+  ],
+};
 
 
 const projects = [
@@ -377,7 +411,7 @@ const projects = [
   {
     name: "ForReal",
     description:
-       "ForReal is a prototype of an AI-powered scam detection platform designed to analyze suspicious messages, screenshots, and URLs using AI integration, OCR, and URL verification to identify potential online scams.",
+      "ForReal is a prototype of an AI-powered scam detection platform designed to analyze suspicious messages, screenshots, and URLs using AI integration, OCR, and URL verification to identify potential online scams.",
     tags: [
       {
         name: "react",

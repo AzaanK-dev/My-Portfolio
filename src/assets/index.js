@@ -30,7 +30,6 @@ import sqlite from "./tech/sqlite.png"
 import python from "./tech/python.png"
 
 import naxasware from "./company/naxasware.png";
-import flyrank from "./company/flyrank.png";
 
 import ccfj from "./company/ccfj.png";
 import techzone from "./company/techzone.png";
@@ -84,7 +83,6 @@ export {
   python,
 
   naxasware,
-  flyrank,
 
   skillnest,
   codeconnect,
