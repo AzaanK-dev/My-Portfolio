@@ -151,8 +151,8 @@ const CredentialsModal = ({ company, docs, initialId, returnFocusTo, onClose }) 
               className="mx-auto block h-auto w-full max-w-2xl bg-white"
             />
           ) : (
-            <div className="flex h-full items-center justify-center px-6 text-center text-[14px]" style={{ color: "#b8b1a5" }}>
-              Your browser can't show PDF previews inline. Use Download PDF below to read this document.
+            <div className="flex h-full flex-col items-center justify-center px-6 text-center text-[14px]" style={{ color: "#b8b1a5" }}>
+              Your browser can't show PDF previews inline. Open: <a className="inline" href={doc.pdf} target="_blank">{doc.pdf}</a> OR Use Download PDF to view.
             </div>
           )}
         </div>
