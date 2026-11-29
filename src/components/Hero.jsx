@@ -86,7 +86,7 @@ const Hero = () => {
         @media (max-width: 640px) { .btns-wrapper { margin-top: 22px; } }
       `}</style>
 
-      <section className="relative w-full min-h-screen mx-auto flex items-center">
+      <section className="relative w-full pt-4 sm:pt-0 mx-auto flex items-center">
 
         <div className={`w-full max-w-7xl mx-auto ${styles.paddingX} flex flex-col lg:flex-row items-center gap-10 pt-28 pb-10`}>
 
