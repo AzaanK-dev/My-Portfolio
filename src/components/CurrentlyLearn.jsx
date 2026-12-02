@@ -19,7 +19,7 @@ const LearningPill = ({ name, icon }) => (
 
 const CurrentlyLearn = () => {
   return (
-    <div className="md:mt-12 bg-black-100 rounded-[20px] py-8">
+    <div className="md:mt-10 py-8">
       <div className="mb-12 text-center">
         <p className={styles.sectionSubText}>Currently Exploring</p>
         <h2 className={styles.sectionHeadText}>Future Interests</h2>

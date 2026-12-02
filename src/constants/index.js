@@ -47,7 +47,12 @@ import {
   nodejs,
   nextjs,
   threejs,
-  git
+  git,
+  reactrouter,
+  postgresql,
+  supabase,
+  typescript,
+  aws,
 } from "../assets";
 
 export const navLinks = [
@@ -169,29 +174,40 @@ const skills = [
 
 const techStack = {
   frontend: [
-    { name: "JavaScript", icon: javascript },
     { name: "Tailwind CSS", icon: tailwind },
     { name: "React", icon: reactjs },
     { name: "Next.js", icon: nextjs },
+    { name: "TypeScript", icon: typescript },
   ],
-
+  
   backend: [
     { name: "Express.js", icon: expressjs },
     { name: "Node.js", icon: nodejs },
     { name: "Django", icon: django },
-  ],
-
-  databases: [
-    { name: "MongoDB", icon: mongodb },
-    { name: "Firebase", icon: firebase },
     { name: "SQlite", icon: sqlite },
   ],
+  
+  databases: [
+    { name: "PostgreSQL", icon: postgresql },
+    { name: "Firebase", icon: firebase },
+    { name: "MongoDB", icon: mongodb },
+    { name: "Supabase", icon: supabase },
+  ],
 
-  // tools: [
-  //   { name: "Python", icon: python },
-  //   { name: "Java (OOP)", icon: java },
-  //   { name: "C++", icon: cProg },
-  // ],
+  languages: [
+    { name: "JavaScript", icon: javascript },
+    { name: "Python", icon: python },
+    { name: "C++", icon: cProg },
+    { name: "Java", icon: java },
+  ],
+  
+  tools: [
+    { name: "HTML", icon: html },
+    { name: "CSS", icon: css },
+    { name: "React Router", icon: reactrouter },
+    { name: "Git", icon: git },
+    { name: "AWS", icon: aws },
+  ],
 };
 
 const learningTechs = [

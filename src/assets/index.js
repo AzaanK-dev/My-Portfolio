@@ -7,6 +7,8 @@ import github from "./github.png";
 import menu from "./menu.svg";
 import close from "./close.svg";
 
+import externalLink from "./tech/externalLink.png";
+
 import html from "./tech/html.png";
 import css from "./tech/css.png";
 import javascript from "./tech/javascript.png";
@@ -14,7 +16,6 @@ import reactjs from "./tech/reactjs.png";
 import figma from "./tech/figma.png";
 import tailwind from "./tech/tailwind.png";
 import git from "./tech/git.png";
-import externalLink from "./tech/externalLink.png";
 import java from "./tech/java.png";
 import cProg from "./tech/cProg.png";
 import firebase from "./tech/firebase.png";
@@ -22,12 +23,18 @@ import msoffice from "./tech/msoffice.png";
 import expressjs from "./tech/expressjs.png";
 import nodejs from "./tech/nodejs.png";
 import mongodb from "./tech/mongodb.png";
-import dsa from "./tech/dsa.png";
-import nextjs from "./tech/nextjs.png";
 import threejs from "./tech/threejs.png";
 import django from "./tech/django.png"
 import sqlite from "./tech/sqlite.png"
 import python from "./tech/python.png"
+import reactrouter from "./tech/reactrouter.png"
+import postgresql from "./tech/postgresql.png"
+import supabase from "./tech/supabase.png"
+import typescript from "./tech/typescript.png"
+import aws from "./tech/aws.png"
+
+import dsa from "./tech/dsa.png";
+import nextjs from "./tech/nextjs.png";
 
 import naxasware from "./company/naxasware.png";
 
@@ -81,6 +88,11 @@ export {
   django,
   sqlite,
   python,
+  reactrouter,
+  postgresql,
+  supabase,
+  typescript,
+  aws,
 
   naxasware,
 
