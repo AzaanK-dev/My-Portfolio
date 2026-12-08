@@ -42,6 +42,8 @@ import ccfj from "./company/ccfj.png";
 import techzone from "./company/techzone.png";
 import ubit from "./company/ubit.png";
 
+import solaros from "./solaros.png";
+import cypher from "./cypher.png";
 import skillnest from "./skillnest.png";
 import codeconnect from "./codeconnect.png";
 import echoplay from "./echoplay.jpg"
@@ -96,6 +98,8 @@ export {
 
   naxasware,
 
+  solaros,
+  cypher,
   skillnest,
   codeconnect,
   echoplay,

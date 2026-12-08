@@ -16,6 +16,8 @@ import {
   sqlite,
   python,
 
+  solaros,
+  cypher,
   skillnest,
   codeconnect,
   echoplay,
@@ -179,14 +181,14 @@ const techStack = {
     { name: "Next.js", icon: nextjs },
     { name: "TypeScript", icon: typescript },
   ],
-  
+
   backend: [
     { name: "Express.js", icon: expressjs },
     { name: "Node.js", icon: nodejs },
     { name: "Django", icon: django },
     { name: "SQlite", icon: sqlite },
   ],
-  
+
   databases: [
     { name: "PostgreSQL", icon: postgresql },
     { name: "Firebase", icon: firebase },
@@ -200,7 +202,7 @@ const techStack = {
     { name: "C++", icon: cProg },
     { name: "Java", icon: java },
   ],
-  
+
   tools: [
     { name: "HTML", icon: html },
     { name: "CSS", icon: css },
@@ -314,36 +316,39 @@ export const productContributions = {
 };
 
 const projects = [
-
   {
-    name: "SkillNest",
+    name: "Solar_OS_ERP",
     description:
-      "SkillNest is a GitHub-powered developer profile builder that analyzes coding activity, repositories, and contribution history to automatically generate structured, ATS-friendly resumes for recruitment purposes.",
+      "A solar business management system that centralizes customer records, leads, site inspections, inventory, quotations, and installation schedules, streamlining operations from inquiry to installation.",
     tags: [
       {
-        name: "react",
+        name: "next.js",
         color: "blue-text-gradient",
       },
       {
-        name: "github API",
+        name: "prisma",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "supabase",
         color: "pink-text-gradient",
       },
       {
-        name: "firebase",
+        name: "postgresql",
         color: "blue-text-gradient",
       },
       {
-        name: "ATS resume",
-        color: "green-text-gradient",
+        name: "REST API",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "typescript",
+        color: "blue-text-gradient",
       },
     ],
-    image: skillnest,
-    live_link: "https://skillnest-web.netlify.app/",
-    source_code_link: "https://github.com/AzaanK-dev/SkillNest-Project",
+    image: solaros,
+    live_link: "https://solar-installation-os-erp.vercel.app/dashboard",
+    source_code_link: "https://github.com/AzaanK-dev/Solar-Installation-OS-ERP",
   },
 
   {
@@ -375,6 +380,72 @@ const projects = [
     image: codeconnect,
     live_link: "https://vibecoding-cc26.vercel.app/",
     source_code_link: "https://github.com/AzaanK-dev/VibeCoding-CC26",
+  },
+
+  {
+    name: "Cypher",
+    description:
+      "Cypher is an anonymous messaging platform that lets users create profiles and generate unique shareable links, enabling anyone to send private, anonymous messages without revealing their identity.",
+    tags: [
+      {
+        name: "next.js",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "resend",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "shadcn",
+        color: "green-text-gradient",
+      },
+      {
+        name: "REST API",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "typescript",
+        color: "green-text-gradient",
+      },
+    ],
+    image: cypher,
+    live_link: "https://cypher-anonymous.vercel.app/",
+    source_code_link: "https://github.com/AzaanK-dev/Cypher",
+  },
+
+  {
+    name: "SkillNest",
+    description:
+      "SkillNest is a GitHub-powered developer profile builder that analyzes coding activity, repositories, and contribution history to automatically generate structured, ATS-friendly resumes for recruitment purposes.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "github API",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "firebase",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "ATS resume",
+        color: "green-text-gradient",
+      },
+    ],
+    image: skillnest,
+    live_link: "https://skillnest-web.netlify.app/",
+    source_code_link: "https://github.com/AzaanK-dev/SkillNest-Project",
   },
 
   {
